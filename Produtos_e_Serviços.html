@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <title> Produtos e Serviços </title>
+</head>
+<body>
+<!-- ======================================= CABEÇALHO ======================================= -->
+    
+    <header> 
+        <div class="logo">        
+            <a href="pagina-inicial.html">
+                <img src="img/Logo.png" width="120px" height="112px">
+            </a>
+            <a href="pagina-inicial.html">
+                <h1 id="name" > BYTE MAIS </h1>
+            </a>
+        </div>
+
+        <div class="navegacao">
+            <div class="zona1">
+                <div class="pesquisa">
+                    <div class="barradepesquisa">
+                        <img src="img/Lupa.png" width="35px" height="35px">
+                        <input id="input" type="search" placeholder="O que você está procurando?">
+                    </div>
+                </div>
+                
+                <div class="outros">
+                    <div class="login">
+                        <img src="img/Conta.png" width="40px" auto>
+                        <div class="info">
+                            <h1 id="destaque"> Minha Conta </h1>
+                            <h1 id="titulo"> Olá, User! </h1>
+                        </div>
+                    </div>
+                    
+                    <div class="icones">
+                        <img src="img/Coracao.png" width="50px" auto>            
+                        <img src="img/Carrinho.png" width="50px" auto>
+                        <a href="Contato.html#linksuporte">         
+                           <img src="img/Suporte.png" width="50px" auto>            
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="zona2">
+                <div class="produtos">
+                    <a href="Produtos_e_Serviços.html">
+                        <h1 id="nav"> PRODUTOS </h1>
+                    </a>
+                </div>
+                
+                <div class="assistencia">
+                    <img src="img/Fenda.png" width="35px" auto>
+                <a href="Contato.html#linkass">
+                    <h1 id="nav"> ASSISTÊNCIA </h1>
+                </a>
+                </div>
+
+                <div class="orcamento">
+                    <img src="img/Orcamento.png" width="35px" auto>
+                    <a href="Contato.html">
+                    <h1 id="nav"> ORÇAMENTO </h1>
+                    </a>
+                </div>
+                
+                <div class="sobrenos">
+                    <a href="nossa-historia.html">
+                        <h1 id="nav"> SOBRE NÓS </h1>                    
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+
+<!-- ======================================= CONTEÚDO ======================================= -->
+    <main>
+
+        <!------- BANNER ------->
+
+        <a href="#atalhoasrock">
+            <div class="banner">
+                <div class="setaesquerda">
+                    <img src="img/setaesquerda.png" width="50px" height="auto">
+                </div>
+                <div class="setadireita">
+                    <img src="img/setadireita.png" width="50px" height="auto">
+                </div>
+            </div>
+        </a>
+        <!--//////////////////-->
+    
+    <!-- ======================================= CATEGORIAS ======================================= -->
+        
+        <div class="categorias">
+            <div class="categoria1">
+                <img src="img/processadores.png">
+                <h1 id="categorias"> PROCESSADORES </h1>
+            </div>
+
+            <div class="categoria2">
+                <img src="img/GPUs.png">
+                <h1 id="categorias"> PLACAS DE VÍDEO </h1>
+            </div>
+
+            <div class="categoria3">
+                <img src="img/PlacasMaes.png">
+                <h1 id="categorias"> PLACAS MÃE </h1>
+            </div>
+
+            <div class="categoria4">
+                <img src="img/Fontes.png">
+                <h1 id="categorias"> FONTES DE ALIMENTAÇÃO </h1>
+            </div>
+            
+            <div class="categoria5">
+                <img src="img/Perifericos.png">
+                <h1 id="categorias"> PERIFÉRICOS </h1>
+            </div>
+        </div>
+
+    <!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+
+    <!-- ======================================= MAIS VENDIDOS ======================================= -->
+        
+        <!------- BASE TÍTULO E ORÇAMENTO ------->
+        
+        <div class="basepai" id="linkprodutos">
+            <div class="basetitulo">
+                <div class="titulocards">
+                    <img src="img/Alta.png" width="40px" height="auto"> <h1 id="titulocards"> MAIS VENDIDOS </h1>
+                </div>
+            </div>
+              
+            <div class="baseorcamento">
+                <div class="atalhoorcamento">
+                    <a href="Contato.html"#linkass>
+                        <p id="orcamento"> SOLICITAR ORÇAMENTO </p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!--------------------------------------->
+
+        <!----------- CARDS CARROSSEL ----------->
+
+        <div class="basecards">
+            
+            <div class="setaesquerda">
+                <img src="img/setaesquerda.png" width="50px" height="auto">
+            </div>
+            
+            <!------- RYZEN 5 7600 ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                    <img src="img/ryzen5.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Processador AMD Ryzen 5 7600, 3.8GHz (5.1GHz Turbo), 6-Cores 12-Threads, AM5... </p>  
+                    <p id="desconto"> <del> De: R$ 1.370,90 por: </del> </p>
+                    <p id="preco"> R$ 1.299,99 </p>
+                    <p id="parcelamento"> 12x de R$ 127,45 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- FONTE GIGABYTE ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/FonteGigabyte.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Fonte Gigabyte P650G PG5, 650W, 80 PLUS Gold, PFC Ativo, Preto - 28200... </p>  
+                    <p id="desconto"> <del> De: R$ 355,54 por: </del> </p>
+                    <p id="preco"> R$ 299,99 </p>
+                    <p id="parcelamento"> 10x de R$ 33,33 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- NVME KINGSTON ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 5.0
+                </div>
+                <img src="img/NvmeKingston.png" width="150px" height="150px">
+                <div class="info">
+                    <p> SSD 500gb Kingston Nv3, M.2 2280, Nvme PCie 4.0 X4, Leitura 5000mb/s, Gravação... </p>  
+                    <p id="desconto"> <del> De: R$ 729,90 por: </del> </p>
+                    <p id="preco"> R$ 611,99 </p>
+                    <p id="parcelamento"> 10x de R$ 67,99 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- RTX 3050 GALAX ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/3050Galax.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Placa de Vídeo Galax NVIDIA GeForce RTX 3050 EX, 6GB, GDDR6, DLSS, Ray Tracing... </p>  
+                    <p id="desconto"> <del> De: R$ 2.011,65 por: </del> </p>
+                    <p id="preco"> R$ 1.499,99 </p>
+                    <p id="parcelamento"> 10x de R$ 176,46 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- PLACA MÃE ASUS ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/PlacaMãeASUS.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Placa Mãe ASUS TUF GAMI-
+                        NG A620AM-PLUS, AMD AM5 m-ATX, DDR5 - 90MB1N30... </p>  
+                    <p id="desconto"> <del> De: R$ 1.222,21 por: </del> </p>
+                    <p id="preco"> R$ 760,99 </p>
+                    <p id="parcelamento"> 10x de R$ 84,55 sem juros no cartão </p>
+                </div>
+            </div>
+            <div class="setadireita">
+                <img src="img/setadireita.png" width="50px" height="auto">
+            </div>
+        </div>
+        
+    <!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+
+    <!-- ======================================= FESTIVAL ASROCK ======================================= -->
+        
+        <!------- BASE TÍTULO E ORÇAMENTO ------->
+        <div class="basepai" id="atalhoasrock">
+            <div class="basetitulo">
+                <div class="titulocards">
+                    <img src="img/Fogo.png" width="35px" height="auto"> <h1 id="titulocards"> FESTIVAL ASROCK!!! </h1>
+                </div>
+            </div>
+            
+            <div class="baseorcamento">
+                <div class="atalhoorcamento">
+                    <a href="Contato.html"#linkass>
+                        <p id="orcamento"> SOLICITAR ORÇAMENTO </p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!--------------------------------------->
+
+        <!----------- CARDS CARROSSEL ----------->
+
+        <div class="baseasrock">
+            
+            <div class="setaesquerda">
+                <img src="img/setaesquerda.png" width="50px" height="auto">
+            </div>
+
+            <!------- PLACA MÃE ASROCK B450M ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 5.0
+                </div>
+                <img src="img/AsrockB450M.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Placa-Mãe AsRock B450M Steel Legend, AMD AM4, mATX, DDR4 </p>  
+                    <p id="desconto"> <del> De: R$ 827,15 por: </del> </p>
+                    <p id="preco"> R$ 579,00 </p>
+                    <p id="parcelamento"> 10x de R$ 64,33 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- ASROCK RX 7600 ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 5.0
+                </div>
+                <img src="img/AsRockRX7600.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Placa de Vídeo RX 7600 Challenger ASRock AMD Radeon, 8GB GDDR6... </p>  
+                    <p id="desconto"> <del> De: R$ 2.823,52 por: </del> </p>
+                    <p id="preco"> R$ 1.899,99 </p>
+                    <p id="parcelamento"> 10x de R$ 223,52 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- FONTE ASROCK ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.4
+                </div>
+                <img src="img/FonteAsRockPro.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Fonte De Alimentação Asrock Pro 650w 80 Plus Bronze Pfc Ativo C/cabo - Pro-650b </p>  
+                    <p id="desconto"> <del> De: R$ 349,99 por: </del> </p>
+                    <p id="preco"> R$ 289,99 </p>
+                    <p id="parcelamento"> 10x de R$ 29,45 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- MONITOR ASROCK PHANTOM ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 5.0
+                </div>
+                <img src="img/AsRockPhantom.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Monitor Gamer AsRock Phantom 25"", FHD, 180Hz, 1ms, IPS, FreeSync Premium.. </p>  
+                    <p id="desconto"> <del> De: R$ 772,21 por: </del> </p>
+                    <p id="preco"> R$ 649,99 </p>
+                    <p id="parcelamento"> 10x de R$ 72,22 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- WATER COOLER ASROCK ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/AsRockPro360.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Water Cooler Asrock Pro 360 ARGB Amd/intel - 90-apra36-baaga6 </p>  
+                    <p id="desconto"> <del> De: R$ 820,69 por: </del> </p>
+                    <p id="preco"> R$ 501,02 </p>
+                    <p id="parcelamento"> 10x de R$52,19 sem juros no cartão </p>
+                </div>
+            
+            </div>
+            <div class="setadireita">
+                <img src="img/setadireita.png" width="50px" height="auto">
+            </div>
+        </div>
+        
+    <!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+
+    <div class="pai">
+        <div class="cardzao1"></div>
+        <div class="cardzao2"></div>
+        <div class="cardzao3"></div>       
+    </div>
+
+    <!-- ======================================= COMPUTADORES BOMBANDO ======================================= -->
+        
+        <!------- BASE TÍTULO E ORÇAMENTO ------->
+        
+        <div class="basepai">
+            <div class="basetitulo">
+                <div class="titulocards">
+                    <img src="img/Computador.png" width="40px" height="auto"> <h1 id="titulocards"> COMPUTADORES BOMBANDO! </h1>
+                </div>
+            </div>
+              
+            <div class="baseorcamento">
+                <div class="atalhoorcamento">
+                    <a href="Contato.html"#linkass>
+                        <p id="orcamento"> SOLICITAR ORÇAMENTO </p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!--------------------------------------->
+
+        <!----------- CARDS CARROSSEL ----------->
+
+        <div class="basecards">
+
+            <div class="setaesquerda">
+                <img src="img/setaesquerda.png" width="50px" height="auto">
+            </div>
+
+            <!------- PC DUNGEON i3 ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/PCDungeon.png" width="150px" height="150px">
+                <div class="info">
+                    <p> PC Gamer T-Gamer Dungeon Intel i3 12100F / NVIDIA GeForce RTX 3050 / 8GB... </p>  
+                    <p id="desconto"> <del> De: R$ 6.120,31 por: </del> </p>
+                    <p id="preco"> R$ 3.779,99 </p>
+                    <p id="parcelamento"> 12x de R$ 370,59 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- PC PICHAU VETALA ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/PCPichauVetala.png" width="150px" height="150px">
+                <div class="info">
+                    <p> PC Gamer Pichau Vetala, AM <br> D Ryzen 5 5500, Radeon RX 9060 8GB, 16GB DDR4... </p>  
+                    <p id="desconto"> <del> De: R$ 8.362,26 por: </del> </p>
+                    <p id="preco"> R$ 4.899,99 </p>
+                    <p id="parcelamento"> 12x de R$ 480,39 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- PC CAPTAIN RYZEN 7 ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 5.0
+                </div>
+                <img src="img/PCCaptain.png" width="150px" height="150px">
+                <div class="info">
+                    <p> PC GAMER CAPTAIN AMD Ryzen 7 5700X / GeForce <br> RTX 5060 Ti / 16GB DDR4... </p>  
+                    <p id="desconto"> <del> De: R$ 13.287,58 por: </del> </p>
+                    <p id="preco"> R$ 7.719,99 </p>
+                    <p id="parcelamento"> 12x de R$ 756,86 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- PC PICHAU KALIYA ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/PCPichauKaliya.png" width="150px" height="150px">
+                <div class="info">
+                    <p> PC Gamer Pichau Kaliya II, <br> Intel i7-12700, GeForce RTX 5060 8GB, 16GB DDR5, SSD.. </p>  
+                    <p id="desconto"> <del> De: R$ 13.929,96 por: </del> </p>
+                    <p id="preco"> R$ 7.999,00 </p>
+                    <p id="parcelamento"> 12x de R$ 784,22 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- PC MANCER ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.8
+                </div>
+                <img src="img/PCMancer.png" width="150px" height="150px">
+                <div class="info">
+                    <p> PC Gamer Mancer GM-035, Intel Core i5, GeForce GTX 1060 3GB, 16GB DDR3, SSD.. </p>  
+                    <p id="desconto"> <del> De: R$ 3.934,11 por: </del> </p>
+                    <p id="preco"> R$ 1.627,65 </p>
+                    <p id="parcelamento"> 10x de R$ 159,57 sem juros no cartão </p>
+                </div>
+            </div>
+            <div class="setadireita">
+                <img src="img/setadireita.png" width="50px" height="auto">
+            </div>
+        </div>
+        
+    <!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+        
+        <!---------------------- CATEGORIAS MARCAS INSANAS ---------------------->
+        <div class="tituloestrutura">
+            <h1 id="titulocards"> MARCAS INSANAS! <img src="img/Alternador.png" width="50px" height="auto"> </h1>
+        </div>
+
+        <div class="estrutura">
+            <div class="cardmedio">            
+                <img src="img/Asrock.png" width="100%" height="auto">
+            </div>
+
+            <div class="cardmedio">
+                <img src="img/Veineda.png" width="100%" height="auto">
+            </div>
+            <div class="cardmedio">                
+                <img src="img/Gigabyte.png" width="100%" height="auto">
+            </div>
+            <div class="cardmedio">                
+                <img src="img/Logitech.png" width="100%" height="auto">
+            </div>
+        </div>
+        <!----------------------------------------------------------------------->
+    
+    <!-- ======================================= PROCESSADORES ======================================= -->
+        
+        <!------- BASE TÍTULO E ORÇAMENTO ------->
+        
+        <div class="basepai">
+            <div class="basetitulo">
+                <div class="titulocards">
+                    <img src="img/Processador.png" width="40px" height="auto"> <h1 id="titulocards"> PROCESSADORES </h1>
+                </div>
+            </div>
+              
+            <div class="baseorcamento">
+                <div class="atalhoorcamento">
+                    <a href="Contato.html"#linkass>
+                        <p id="orcamento"> SOLICITAR ORÇAMENTO </p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!--------------------------------------->
+
+        <!----------- CARDS CARROSSEL ----------->
+
+        <div class="basecards">
+
+            <div class="setaesquerda">
+                <img src="img/setaesquerda.png" width="50px" height="auto">
+            </div>
+
+            <!------- RYZEN 7 9800X3D ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/Ryzen79800X3D.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Processador AMD Ryzen 7 9800X3D, 5.2GHz, 8 Núcleos, 16 Threads, AM5, c/ iGPU... </p>  
+                    <p id="desconto"> <del> De: R$ 3.333,32 por: </del> </p>
+                    <p id="preco"> R$ 2.389,99 </p>
+                    <p id="parcelamento"> 10x de R$ 265,55 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- i7 CORE ULTRA 265K ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/i7Ultra265K.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Processador Intel Core Ultra 7 265K, 5.5GHz, Cache 30MB, <br> 20 Núcleos, 20 Threads... </p>  
+                    <p id="desconto"> <del> De: R$ 3.529,40 por: </del> </p>
+                    <p id="preco"> R$ 1.999,99 </p>
+                    <p id="parcelamento"> 10x de R$ 235,29 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- RYZEN 5 5500 ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.8
+                </div>
+                <img src="img/Ryzen55500.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Processador AMD Ryzen 5 5500, 4.2GHz, Cache 19MB, <br> 6 Núcleos, 12 Threads... </p>  
+                    <p id="desconto"> <del> De: R$ 1.119,18 por: </del> </p>
+                    <p id="preco"> R$ 529,99 </p>
+                    <p id="parcelamento"> 10x de R$ 62,35 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- RYZEN 9 9950X3D2 ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 5.0
+                </div>
+                <img src="img/Ryzen99950X3D2.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Processador AMD Ryzen 9 9950X3D2, 5.6GHz, Cache 208MB, 16 Núcleos, 32 Thre.. </p>  
+                    <p id="desconto"> <del> De: R$ 11.764,69 por: </del> </p>
+                    <p id="preco"> R$ 6.599,99 </p>
+                    <p id="parcelamento"> 10x de R$ 776,46 sem juros no cartão </p>
+                </div>
+            </div>
+
+            <!------- i5 12400F ------->
+            <div class="card1">
+                <div class="nota">
+                    <img src="img/Estrela.png" width="15px" height="15px"> 4.9
+                </div>
+                <img src="img/i512400F.png" width="150px" height="150px">
+                <div class="info">
+                    <p> Processador Intel Core i5-12400F, 4.4GHz, Cache <br> 18MB, 6 Núcleos, 12 Threa... </p>  
+                    <p id="desconto"> <del> De: R$ 1.658,32 por: </del> </p>
+                    <p id="preco"> R$ 859,99 </p>
+                    <p id="parcelamento"> 10x de R$ 101,17 sem juros no cartão </p>
+                </div>
+            </div>
+            <div class="setadireita">
+                <img src="img/setadireita.png" width="50px" height="auto">
+            </div>
+        </div>
+        
+    <!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+    
+    <!---------------------- CATEGORIAS SERVIÇOS ---------------------->
+    <div class="servicos">
+        <div class="cardservico">
+            <a href="Contato.html#linkass">
+                <img src="img/AssistenciaTecnica.png" width="100%" height="auto">
+            </a>
+            <a href="Contato.html#linkass">
+                <h1 id="title"> ASSISTÊNCIA TÉCNICA </h1>
+            </a>
+                <p id="text"> Conserto, limpeza e montagem para seu PC! </p>
+        </div>
+
+        <div class="cardservico">
+            <a href="Contato.html#linkass">    
+                <img src="img/Orçamento.png" width="100%" height="auto">
+            </a>
+            <a href="Contato.html#linkass">    
+                <h1 id="title"> ORÇAMENTO </h1>
+            </a>
+                <p id="text"> Solicite orçamentos pelo nosso formulário! </p>
+        </div>
+
+        <div class="cardservico">            
+            <a href="Contato.html#linksuporte">
+                <img src="img/Support.png" width="100%" height="auto">
+            </a>
+            <a href="Contato.html#linksuporte">    
+                <h1 id="title"> SUPORTE </h1>
+            </a>
+                <p id="text"> Problemas ou perguntas? Contate nosso suporte! </p>
+        </div>
+    </div>
+    <!----------------------------------------------------------------->
+
+<!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+    </main>
+
+<!-- ======================================= RODAPÉ ======================================= -->
+    <footer>
+        <div class="linha">
+            <div class="atendimento">
+                <img src="img/SuporteAzul.png" width="7%" height="auto">
+                <a href="Contato.html#linksuporte">
+                    <p id="tipos"> Atendimento </p>
+                </a>
+            </div>
+            
+            <div class="orçamentos">
+                <img src="img/Chat.png" width="7%" height="auto">
+                <a href="Contato.html"#linkass>
+                    <p id="tipos"> Orçamentos </p>   
+                </a>
+            </div>
+
+            <div class="local">
+                <img src="img/Alfinete.png" width="6%" height="auto">
+                <p id="tipos"> Dourados - MS </p>
+            </div>
+        </div>
+
+        <div class="pedaço1">
+            <div class="area">
+                <h1 id="titulofooter"> Byte Mais </h1>
+                <p id="textofooter"> Sua Tecnologia, nossa prioridade! </p>     
+                <p id="textofooter"> Desde 2018 oferecendo soluções em informática. </p>
+                <img src="img/Logo.png" width="11%" height="auto">
+            </div>
+            <div class="area">
+                <h1 id="titulofooter"> Navegação </h1>
+                
+                <a href="pagina-inicial.html">
+                    <p id="textofooter"> Página Inicial </p> 
+                </a>
+
+                <a href="Produtos_e_Serviços.html">
+                    <p id="textofooter"> Produtos e Serviços </p>
+                </a>
+                
+                <a href="nossa-historia.html">
+                    <p id="textofooter"> Sobre a Empresa </p>
+                </a>
+                
+                <a href="Contato.html">
+                    <p id="textofooter"> Contato </p>
+                </a>
+            </div>
+        </div>
+        <div class="pedaço2">
+            <div class="area"> 
+                <h1 id="titulofooter"> Atendimento </h1>
+                <p id="textofooter"> (67) 3421-4580 </p>     
+                <p id="textofooter"> WhatsApp </p>
+                <p id="textofooter"> Seg. a Sex.: 8h às 18h </p>
+                <p id="textofooter"> Sáb.: 8h às 12h </p>
+            </div>
+            <div class="area">             
+                <h1 id="titulofooter"> Redes Sociais </h1>
+                <img id="redes" src="img/Instagram.png" width="4%" height="auto">
+                <img id="redes" src="img/Facebook.png" width="4%" height="auto">
+                <img id="redes" src="img/Telegram.png" width="4%" height="auto">
+                <p id="textofooter"> @bytemaisinformatica </p>     
+            </div>
+        </div>    
+    </footer>
+    <div class="copy">
+        <p id="copyright"> © 2026 Byte Mais. Todos os direitos reservados.  </p>
+        <p id="copyright"> Desenvolvido para oferecer a melhor experiência em informática. </p>
+    </div>
+<!-- ////////////////////////////////////////////////////////////////////////////////////// -->
+</body>
+</html>

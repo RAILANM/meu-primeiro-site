@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <title> Produtos e Serviços </title>
+</head>
+<body>
+<!-- ======================================= CABEÇALHO ======================================= -->
+    
+    <header> 
+        <div class="logo">        
+            <a href="pagina-inicial.html">
+                <img src="img/Logo.png" width="120px" height="112px">
+            </a>
+            <a href="pagina-inicial.html">
+                <h1 id="name" > BYTE MAIS </h1>
+            </a>
+        </div>
+
+        <div class="navegacao">
+            <div class="zona1">
+                <div class="pesquisa">
+                    <div class="barradepesquisa">
+                        <img src="img/Lupa.png" width="35px" height="35px">
+                        <input id="input" type="search" placeholder="O que você está procurando?">
+                    </div>
+                </div>
+                
+                <div class="outros">
+                    <div class="login">
+                        <img src="img/Conta.png" width="40px" auto>
+                        <div class="info">
+                            <h1 id="destaque"> Minha Conta </h1>
+                            <h1 id="titulo"> Olá, User! </h1>
+                        </div>
+                    </div>
+                    
+                    <div class="icones">
+                        <img src="img/Coracao.png" width="50px" auto>            
+                        <img src="img/Carrinho.png" width="50px" auto>
+                        <a href="Contato.html#linksuporte">         
+                           <img src="img/Suporte.png" width="50px" auto>            
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="zona2">
+                <div class="produtos">
+                    <a href="Produtos_e_Serviços.html">
+                        <h1 id="nav"> PRODUTOS </h1>
+                    </a>
+                </div>
+                
+                <div class="assistencia">
+                    <img src="img/Fenda.png" width="35px" auto>
+                <a href="Contato.html#linkass">
+                    <h1 id="nav"> ASSISTÊNCIA </h1>
+                </a>
+                </div>
+
+                <div class="orcamento">
+                    <img src="img/Orcamento.png" width="35px" auto>
+                    <a href="Contato.html">
+                    <h1 id="nav"> ORÇAMENTO </h1>
+                    </a>
+                </div>
+                
+                <div class="sobrenos">
+                    <a href="nossa-historia.html">
+                        <h1 id="nav"> SOBRE NÓS </h1>                    
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<!-- ///////////////////////////////////////////////////////////////////////////////////////// -->
+
+    <div class="voltar">
+        <a href="Produtos_e_Serviços.html">
+            <img src="img/Seta.png" width="15%" height="auto">
+            <h1> Voltar </h1>
+        </a>
+    </div>
+    <main>
+        
+    <form action="#" method="get">
+
+        <div class="formulario" id="linkass">
+
+            <div class="formtitle">
+                <div class="titleimg">
+                    <img src="img/Calculadora.png" width="30px" height="35px">
+                    <h1> Solicitar orçamento </h1>
+                </div> 
+                <p> Preencha os campos abaixo para receber uma proposta personalizada. </p>
+            </div>
+            
+            <h1> Dados pessoais </h1>
+            <div class="campo">
+                <label for="nome"> Nome completo </label>
+                <input type="text" placeholder="Seu nome" id="nome" name="nome">
+            </div>
+
+            <div class="campo">
+                <label for="email"> E-mail </label>
+                <input type="email" placeholder="seuemail@exemplo.com" id="email" name="email">
+            </div>
+
+            <div class="campo">
+                <label for="telefone"> Telefone / WhatsApp </label>
+                <input type="tel" placeholder="(67) 1234-5678" id="telefone" name="telefone">
+            </div>
+
+            <h1> Detalhes do orçamento </h1>
+
+            <div class="campo">
+                <label for="categoria"> O que você procura? </label>
+                <select name="tipo">
+                    <option> Selecione uma categoria </option>
+                    <option> Computador montado </option>
+                    <option> Manutenção </option>
+                    <option> Acessórios </option>
+                    <option> Outros </option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="desejo"> Qual produto ou serviço deseja? </label>
+                <input type="text" placeholder="Ex: manutenção de computador, montagem de PC..." id="desejo" name="desejo">
+            </div>
+            <div class="campo">
+                <label for="orcamento"> Qual é seu orçamento previsto? </label>
+                <select name="tipo">
+                    <option> Selecione uma faixa de valor </option>
+                    <option> Até R$ 500 </option>
+                    <option> R$ 500 a R$ 1.500 </option>
+                    <option> R$ 1.500 a R$ 3.000 </option>
+                    <option> Acima de R$ 3.000 </option>
+                    <option> A definir </option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem"> Descreva o que procura </label>
+                <textarea placeholder="Descreva suas necessidades, especificações ou dúvidas..." id="mensagem" name="mensagem"> </textarea>
+            </div>
+            <div class="botoes">
+                <button type="reset" id="limpar"> LIMPAR </button>
+                <button type="submit" id="enviar"> ENVIAR </button>
+            </div>
+        </div>
+
+    </form>
+    <hr>
+    <form action="#" method="get">
+
+        <div class="formulario" id="linksuporte">
+
+            <div class="formtitle">
+                <div class="titleimg">
+                    <img src="img/Chatting.png" width="30px" height="35px">
+                    <h1> Fale conosco </h1>
+                </div> 
+                <p> Envie sua dúvida ou entre em contato com nossa equipe. Estamos à disposição! </p>
+            </div>
+            
+            <div class="campo">
+                <label for="nome"> Nome completo </label>
+                <input type="text" placeholder="Seu nome" id="nome" name="nome">
+            </div>
+
+            <div class="campo">
+                <label for="email"> E-mail </label>
+                <input type="email" placeholder="seuemail@exemplo.com" id="email" name="email">
+            </div>
+
+            <div class="campo">
+                <label for="assunto"> Assunto do contato </label>
+                <select name="tipo">
+                    <option> Escolha o assunto </option>
+                    <option> Dúvidas </option>
+                    <option> Suporte técnico </option>
+                    <option> Garantia </option>
+                    <option> Sugestões </option>
+                    <option> Reclamações </option>
+                    <option> Outro(s) </option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="numatendimento"> Número do pedido ou atendimento </label>
+                <input type="text" placeholder="Informe, caso possua" id="numatendimento" name="numatendimento">
+            </div>
+            <div class="campo">
+                <label for="preferencia"> Como prefere receber nosso retorno? </label>
+                <select name="tipo">
+                    <option> Escolha o de sua preferência </option>
+                    <option> E-mail </option>
+                    <option> WhatsApp </option>
+                    <option> Outro </option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem"> Sua mensagem </label>
+                <textarea placeholder="Escreva sua dúvida, solicitação ou mensagem..." id="mensagem" name="mensagem"> </textarea>
+            </div>
+            <div class="botoes">
+                <button type="reset" id="limpar"> LIMPAR </button>
+                <button type="submit" id="enviar"> ENVIAR </button>
+            </div>
+        </div>
+
+    </form>
+<!-- ARRUMAR AS IDS E FOR DOS INPUTS-->
+    </main>
+<!-- ======================================= RODAPÉ ======================================= -->
+    <footer>
+        <div class="linha">
+            <div class="atendimento">
+                <img src="img/SuporteAzul.png" width="7%" height="auto">
+                <a href="Contato.html#linksuporte">
+                    <p id="tipos"> Atendimento </p>
+                </a>
+            </div>
+            
+            <div class="orçamentos">
+                <img src="img/Chat.png" width="7%" height="auto">
+                <a href="Contato.html"#linkass>
+                    <p id="tipos"> Orçamentos </p>   
+                </a>
+            </div>
+
+            <div class="local">
+                <img src="img/Alfinete.png" width="6%" height="auto">
+                <p id="tipos"> Dourados - MS </p>
+            </div>
+        </div>
+
+        <div class="pedaço1">
+            <div class="area">
+                <h1 id="titulofooter"> Byte Mais </h1>
+                <p id="textofooter"> Sua Tecnologia, nossa prioridade! </p>     
+                <p id="textofooter"> Desde 2018 oferecendo soluções em informática. </p>
+                <img src="img/Logo.png" width="11%" height="auto">
+            </div>
+            <div class="area">
+                <h1 id="titulofooter"> Navegação </h1>
+                
+                <a href="pagina-inicial.html">
+                    <p id="textofooter"> Página Inicial </p> 
+                </a>
+
+                <a href="Produtos_e_Serviços.html">
+                    <p id="textofooter"> Produtos e Serviços </p>
+                </a>
+                
+                <a href="nossa-historia.html">
+                    <p id="textofooter"> Sobre a Empresa </p>
+                </a>
+                
+                <a href="Contato.html">
+                    <p id="textofooter"> Contato </p>
+                </a>
+            </div>
+        </div>
+        <div class="pedaço2">
+            <div class="area"> 
+                <h1 id="titulofooter"> Atendimento </h1>
+                <p id="textofooter"> (67) 3421-4580 </p>     
+                <p id="textofooter"> WhatsApp </p>
+                <p id="textofooter"> Seg. a Sex.: 8h às 18h </p>
+                <p id="textofooter"> Sáb.: 8h às 12h </p>
+            </div>
+            <div class="area">             
+                <h1 id="titulofooter"> Redes Sociais </h1>
+                <img id="redes" src="img/Instagram.png" width="4%" height="auto">
+                <img id="redes" src="img/Facebook.png" width="2%" height="auto">
+                <img id="redes" src="img/Telegram.png" width="4%" height="auto">
+                <p id="textofooter"> @bytemaisinformatica </p>     
+            </div>
+        </div>    
+    </footer>
+    <div class="copy">
+        <p id="copyright"> © 2026 Byte Mais. Todos os direitos reservados.  </p>
+        <p id="copyright"> Desenvolvido para oferecer a melhor experiência em informática. </p>
+    </div>
+<!-- ////////////////////////////////////////////////////////////////////////////////////// -->
+</body>
+</html>
