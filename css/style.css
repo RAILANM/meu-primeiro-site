@@ -173,7 +173,7 @@ header{
                 }
 
 .banner{
-    background-image: url(../img/Banner.png);
+    background-image: url(../img/banner.png);
     background-size: cover;
     background-position: center;
     width: 100%;
@@ -749,7 +749,7 @@ a{
     width: 80%;
     max-width: 1200px;
     margin-right: 1%;
-    margin-left: 1%;
+    margin-left: 10%;
     margin-top: 5%;
     margin-bottom: 5%;
 }
@@ -1380,6 +1380,330 @@ a{
         width: 70%;
     }
     /*============================================================*/
+
+    /*====================== PÁGINA INICIAL E NOSSA HISTÓRIA ======================*/
+
+.codigos{
+    margin-right: 1%;
+    margin-left: 1%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+
+    .loja{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #destaque{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: #114ED6;
+            font-size: 90px;
+        }
+
+        #titulo{
+         font-family: 'Black Ops One', sans-serif;
+         font-weight: 400;
+         color: #114ED6;
+         font-size: 60px; 
+     }
+ }
+
+ .caracteristicas{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1%;
+    margin-left: 1%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    
+.caracteristicas img{
+    width: 10%;
+    height: 5%;
+
+}
+
+}
+
+.oferecemos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    max-width: 1200px;
+    margin-right: 1%;
+    margin-left: 10%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+
+
+}
+.oferecemos img{
+        width: 140px;
+        height: auto;
+}
+
+.servicos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1%;
+    margin-left: 1%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+
+    .servicos img{
+        width: 50px;
+        height: auto;
+    }
+
+    .titulo{
+        font-size: 10px ;
+        font-family: 'Black Ops One', sans-serif;
+        font-weight: 400;
+        color: black;
+    }
+}
+}
+/*==========================================================*/
+
+/*========================= CONTEÚDO HISTÓRIA =========================*/
+
+.conteudo-de-informacao{
+    margin-right: 1%;
+    margin-left: 1%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+
+    .titulo-inicial{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #nos-conheca{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: #114ED6;
+            font-size: 90px;
+        }
+    }
+
+    .texto1{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        max-width: 1200px;
+        margin-right: 1%;
+        margin-left: 9%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #uma-loja{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+            font-size: 35px
+        }
+    }
+
+    .A-loja{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+    }
+
+    .texto2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #Info1{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+            font-size: 35px
+        }
+    }
+
+    .segundo-titulo{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #nossa-historia{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: #114ED6;
+            font-size: 90px;
+        }
+    }
+
+    .texto3{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 6%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #surgimento{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+            font-size: 35px
+        }
+    }
+
+    .atualmente{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+    }
+
+    .texto4{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #Info2{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+        }
+    }
+
+    .terceiro-titulo{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #motivacao{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: #114ED6;
+            font-size: 90px;
+        }
+    }
+
+    .texto5{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 6%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #objetivo{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+            font-size: 35px
+        }
+    }
+
+    .pontos-positivos{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #pos1{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+        }
+    }
+
+    .pontos-positivos2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 6%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #pos2{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+        }
+    }
+
+    .pontos-positivos3{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1%;
+        margin-left: 7%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #pos3{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+        }
+    }
+
+    .pontos-positivos4{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 6%;
+        margin-left: 1%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+
+        #pos4{
+            font-family: 'Black Ops One', sans-serif;
+            font-weight: 400;
+            color: black;
+        }
+    }
+}
 
 
 }
